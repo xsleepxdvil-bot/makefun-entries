@@ -1,10 +1,7 @@
-// Famous Last Words Before Prod Breaks — a make.fun entry.
-//
-// Prints exactly one line: the thing an AI coding agent says in the
-// instant before it breaks production. Deterministic: no input, no
-// randomness, no time, no network — the same line on every run.
+import { mkdirSync, writeFileSync } from "node:fs";
 
-const line: string =
-  "It's just a one-line change — I'll deploy it straight to prod, what could possibly go wrong?";
+const line =
+  "ERR_LAUNDRY_OVERFLOW: Unable to fold — the clean pile has achieved sentience and is now unionising against you.";
 
-console.log(line);
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", line, "utf8");
