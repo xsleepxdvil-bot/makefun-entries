@@ -1,9 +1,7 @@
-"""Print one funny, believable excuse for being late."""
+import os
 
-EXCUSE = (
-    'Sorry I\'m late — I was ready early, then I sat down for '
-    '"just one minute," and that minute quietly became twenty.'
-)
+LINE = "Sorry — I spent Monday and Tuesday polishing the easy 10% so I'd feel productive, then met the hard 90% this morning like we'd never been introduced."
 
-if __name__ == "__main__":
-    print(EXCUSE)
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(LINE)

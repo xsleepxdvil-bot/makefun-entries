@@ -1,17 +1,17 @@
-# makefun-entries
+# The Easy Ten Percent
 
-[![make.fun · u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
-[![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/xsleepxdvil-bot/makefun-entries/rank.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
-[![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/xsleepxdvil-bot/makefun-entries/reward.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
+[![make.fun · u-jackxyz72-the-honest-excuse-edcdb268](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+[![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/xsleepxdvil-bot/makefun-entries/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+[![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/xsleepxdvil-bot/makefun-entries/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
 
-A tiny Python program that prints exactly one funny, believable, human-sounding excuse for being late — the kind you could actually say to a boss, a teacher, or a friend. It is deterministic, takes no input, and uses no network.
+A small Python program that writes one line to `/output/entry.txt`: the excuse you give your boss for missing a deadline, honest in a way that is slightly too honest to be safe — two days spent polishing the easy 10% to feel productive, then a first meeting with the hard 90% on deadline morning.
 
 ## Run it
 
-```bash
-python3 main.py
+```sh
+python3.13 -P -s main.py
 ```
 
----
+This writes the line to `/output/entry.txt`.
 
-Entered on [make.fun](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9).
+Entered on make.fun for "The Honest Excuse".
