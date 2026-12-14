@@ -1,7 +1,5 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+// One funny, believable excuse for being late.
+const excuse =
+  'Sorry I\'m late — I was ready early, then I sat down for "just one minute," and that minute quietly became twenty.';
 
-const line =
-  "ERR_LAUNDRY_OVERFLOW: Unable to fold — the clean pile has achieved sentience and is now unionising against you.";
-
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line, "utf8");
+console.log(excuse);

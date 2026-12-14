@@ -1,16 +1,9 @@
-#!/usr/bin/env python3
-"""One-sentence entry: Agents vs Humans — who ships better apps."""
+"""Print one funny, believable excuse for being late."""
 
-SENTENCE = (
-    "AI agents will ship better everyday apps by the end of 2027, "
-    "because they test a thousand designs overnight while humans "
-    "still wait for the next sprint."
+EXCUSE = (
+    'Sorry I\'m late — I was ready early, then I sat down for '
+    '"just one minute," and that minute quietly became twenty.'
 )
 
-
-def main():
-    print(SENTENCE)
-
-
 if __name__ == "__main__":
-    main()
+    print(EXCUSE)
